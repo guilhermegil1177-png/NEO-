@@ -8,7 +8,7 @@ import { AgentsPanel } from '@/components/neo/dashboard/AgentsPanel';
 import { WorkLogPanel } from '@/components/neo/dashboard/WorkLogPanel';
 import { HudChatbox } from '@/components/neo/dashboard/HudChatbox';
 import { MobileSwipe } from '@/components/neo/dashboard/MobileSwipe';
-import { NeoOrb } from '@/components/neo/command/NeoOrb';
+import { ThoughtCloud } from '@/components/neo/command/ThoughtCloud';
 
 const Dashboard = () => {
   const { user, loading } = useAuth();
@@ -71,7 +71,7 @@ const Dashboard = () => {
             <span className="hud-corner hud-corner-tr" />
             <span className="hud-corner hud-corner-bl" />
             <span className="hud-corner hud-corner-br" />
-            <NeoOrb state="idle" label="NEOCORE" context="AWAITING COMMAND..." />
+            <ThoughtCloud state="idle" label="NEOCORE" context="AWAITING COMMAND..." />
           </div>
         </div>
         <div className="col-span-3 flex flex-col gap-4">

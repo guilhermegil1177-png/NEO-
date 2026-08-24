@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
-import { NeoOrb } from "@/components/neo/command/NeoOrb";
+import { ThoughtCloud } from "@/components/neo/command/ThoughtCloud";
 import { SystemStatusPanel } from "./SystemStatusPanel";
 import { FinancialPanel } from "./FinancialPanel";
 import { AgentsPanel } from "./AgentsPanel";
@@ -44,7 +44,7 @@ export const MobileSwipe = () => {
               <span className="hud-corner hud-corner-tr" />
               <span className="hud-corner hud-corner-bl" />
               <span className="hud-corner hud-corner-br" />
-              <NeoOrb state="idle" label="NEOCORE" context="AWAITING COMMAND..." />
+              <ThoughtCloud state="idle" label="NEOCORE" context="AWAITING COMMAND..." />
             </div>
           )}
           {screen === "finance" && (

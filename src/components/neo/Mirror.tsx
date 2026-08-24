@@ -3,7 +3,7 @@ import { useEffect, useState } from "react";
 import { motion } from "framer-motion";
 import { Mic, Send, Sparkles } from "lucide-react";
 import { supabase } from "@/integrations/supabase/client";
-import { NeoOrb } from "@/components/neo/command/NeoOrb";
+import { ThoughtCloud } from "@/components/neo/command/ThoughtCloud";
 import { ChatMessage, type NeoMessage } from "@/components/neo/ChatMessage";
 import { ThinkingIndicator } from "@/components/neo/ThinkingIndicator";
 import { toast } from "sonner";
@@ -109,7 +109,7 @@ export const Mirror = () => {
 
       <div className="flex-shrink-0 flex items-center justify-center py-3">
         <div className="w-[260px] h-[260px] md:w-[320px] md:h-[320px]">
-          <NeoOrb state={orbState} label={(botData.nome || "AGENT").slice(0, 8).toUpperCase()} context={
+          <ThoughtCloud state={orbState} label={(botData.nome || "AGENT").slice(0, 8).toUpperCase()} context={
             orbState === "thinking" ? "PROCESSING..." :
             orbState === "speaking" ? "TRANSMITTING..." :
             "AWAITING COMMAND..."

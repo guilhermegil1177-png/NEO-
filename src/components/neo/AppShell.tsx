@@ -120,8 +120,8 @@ export function AppShell({ children }: AppShellProps) {
       </main>
 
       {/* ── Mobile Bottom Nav ── */}
-      <nav className="md:hidden fixed bottom-0 left-0 right-0 z-50 border-t border-primary/20 bg-[hsl(0_0%_3%/0.95)] backdrop-blur-xl">
-        <div className="flex items-center justify-around px-2 py-2">
+      <nav className="md:hidden fixed bottom-0 left-0 right-0 z-50 border-t border-primary/20 bg-[hsl(0_0%_3%/0.95)] backdrop-blur-xl pb-[env(safe-area-inset-bottom)]">
+        <div className="flex items-center justify-around px-1 py-1.5">
           {NAV.map(({ to, label, icon: Icon, short }) => {
             const active = to === "/" ? location.pathname === "/" : location.pathname.startsWith(to);
             return (
@@ -129,7 +129,7 @@ export function AppShell({ children }: AppShellProps) {
                 key={to}
                 to={to}
                 className={cn(
-                  "flex flex-col items-center gap-0.5 px-4 py-1.5 rounded transition-all",
+                  "flex flex-col items-center gap-0.5 px-3 py-2 rounded transition-all min-w-[56px]",
                   active ? "text-primary" : "text-muted-foreground"
                 )}
               >
