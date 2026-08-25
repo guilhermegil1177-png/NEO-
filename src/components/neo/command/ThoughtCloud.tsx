@@ -7,7 +7,7 @@ interface ThoughtCloudProps {
   className?: string;
 }
 
-export default function ThoughtCloud({ state = "idle", className = "" }: ThoughtCloudProps) {
+export function ThoughtCloud({ state = "idle", className = "" }: ThoughtCloudProps) {
   const canvasRef = useRef<HTMLCanvasElement>(null);
   const stateRef = useRef<NeoState>(state);
 
